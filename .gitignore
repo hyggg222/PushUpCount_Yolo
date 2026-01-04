@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+test_res/
+data/
+*.mp4
+*.avi
+runs/
