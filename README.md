@@ -26,7 +26,7 @@ This is an educational Computer Vision project designed to count push-up repetit
 
 ```
 GymAI/
-├── data/               # Input videos
+├── data/               # Input videos (add your test video here)
 ├── src/                # Source code
 │   ├── body_point.py   # Main pose detection logic
 │   ├── main_pushup.py  # Push-up counting application
@@ -54,17 +54,36 @@ GymAI/
 
 ## 📖 Usage
 
-Run the main push-up counter:
+### Running the Push-Up Counter
+
+To run the main application:
+
+1.  Place your test video in the `data/` folder.
+2.  Open `src/main_pushup.py` and ensure the variable `video_name` matches your video filename (default is `test_video.mp4`).
+3.  Run the command:
 
 ```bash
 python src/main_pushup.py
 ```
 
-To extract keypoints to a CSV file:
+### Extracting Keypoints to CSV
+
+To extract keypoints for dataset creation or analysis:
 
 ```bash
 python src/extract_keypoint_to_csv.py
 ```
+
+This will save the output to `test_res/keypoints_reps.csv`.
+
+## 🧪 How to Test
+
+1.  **Prepare a Video:** Record a video of yourself doing push-ups. Ensure your full body is visible from the side.
+2.  **Add to Data Folder:** Rename the file to `test_video.mp4` and move it to the `data/` folder.
+3.  **Run the Script:** Execute `python src/main_pushup.py`.
+4.  **View Results:**
+    - The application will open a window showing the pose detection and rep count.
+    - Processed videos and CSV data will be saved in the `test_res/` folder.
 
 ## ⚠️ Disclaimer
 
